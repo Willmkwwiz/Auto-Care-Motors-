@@ -108,49 +108,208 @@ const WORKSHOP_PROJECTS = [
   },
   {
     id: "nissan-primera-bs339-restoration",
-    vehicle: "NISSAN PRIMERA (BS 339 — MASKING & FINISHED)",
-    badge: "FRONT MASKING, BAY CHECK & REFINISHING • LILONGWE",
+    vehicle: "NISSAN PRIMERA (BS 339 — DAMAGE REPAIR & TEAL RESPRAY)",
+    badge: "REAR REPAIR, MASKING & TEAL RESPRAY • LILONGWE",
     summary:
-      "Front-end masking in the shaded bay through finished teal exterior angles on Nissan Primera BS 339.",
+      "From a dark blue Primera with peeling rear paint, through sanding, lamp removal and masking, to a finished teal exterior on Nissan Primera BS 339.",
     thenImage: "images/primera-front-masked-bay.jpg",
     nowImage: "images/primera-bs339-left-front-yard.jpg",
     thenLabel: "FRONT MASKED IN BAY",
     nowLabel: "FINISHED BS 339 EXTERIOR",
     stages: [
       {
-        title: "01. Front Masking & Lamp Removal",
+        title: "01. Left Side Before Work",
+        img: "images/primera-bs339-left-side-before.jpg",
+        desc: "Left side of the Primera as it arrived, parked under the workshop canopy with its original dark blue paint."
+      },
+      {
+        title: "02. Right Side Before Work",
+        img: "images/primera-bs339-right-side-before.jpg",
+        desc: "Right side profile in the workshop yard before any bodywork started, with the Auto Care Motors building behind."
+      },
+      {
+        title: "03. Rear Quarter Paint Damage",
+        img: "images/primera-bs339-rear-quarter-damage.jpg",
+        desc: "Rear three-quarter showing old paint lifting on the right rear corner and a worn rear bumper."
+      },
+      {
+        title: "04. Sanding & Primer on Rear Corner",
+        img: "images/primera-bs339-rear-sanding-primer.jpg",
+        desc: "Close-up of the rear corner being sanded back, with primer on the bumper edge and sanding tools on the ground."
+      },
+      {
+        title: "05. Rear Lamps Removed",
+        img: "images/primera-bs339-rear-lamps-off.jpg",
+        desc: "Rear view with both tail lamps taken out and the damaged paint patch exposed before refinishing."
+      },
+      {
+        title: "06. Rear Plate & Lamps Off",
+        img: "images/primera-bs339-rear-plate-off.jpg",
+        desc: "Rear of the car stripped down for bodywork, with number plate and tail lamps removed."
+      },
+      {
+        title: "07. Front Masking & Lamp Removal",
         img: "images/primera-front-masked-bay.jpg",
         desc: "Windshield, side glass, and wheel masked with front headlamps removed over the workshop pit."
       },
       {
-        title: "02. Service Bay Alignment Check",
+        title: "08. Service Bay Alignment Check",
         img: "images/primera-bs339-bay.jpg",
         desc: "Front end aligned over the concrete inspection bay."
       },
       {
-        title: "03. Front View in Workshop Yard",
+        title: "09. Masked Side & Teal Paint Coat",
+        img: "images/primera-bs339-side-masked-teal-coat.jpg",
+        desc: "Windows and wheel arches covered in newspaper while the teal coat goes on, with the bonnet raised and the rear bumper off the car."
+      },
+      {
+        title: "10. Front View in Workshop Yard",
         img: "images/primera-bs339-front-yard.jpg",
         desc: "Front view of BS 339 in the yard facing the workshop wall and carwash bays."
       },
       {
-        title: "04. Left Front Three-Quarter Yard View",
+        title: "11. Left Front Three-Quarter Yard View",
         img: "images/primera-bs339-left-front-yard.jpg",
         desc: "Left side, hood, headlamps, and alloy wheels parked in the workshop yard."
       },
       {
-        title: "05. Rear View & PRIMERA Badge",
+        title: "12. Front Left Angle with Alloy Wheels",
+        img: "images/primera-bs339-front-left-angle-yard.jpg",
+        desc: "Finished teal Primera seen from the front left, parked in the yard with its alloy wheels clean."
+      },
+      {
+        title: "13. Rear View & PRIMERA Badge",
         img: "images/primera-bs339-rear-yard.jpg",
         desc: "Rear hatch, tail lamps, bumper, and PRIMERA badge on BS 339 in the yard."
       },
       {
-        title: "06. Right Rear Bay View Under Canopy",
+        title: "14. Right Rear Bay View Under Canopy",
         img: "images/primera-bs339-right-rear-canopy.jpg",
         desc: "Right rear quarter, window tint, and BS 339 rear plate under the workshop canopy."
       },
       {
-        title: "07. Left Rear Bay View Under Canopy",
+        title: "15. Left Rear Bay View Under Canopy",
         img: "images/primera-bs339-left-rear-canopy.jpg",
         desc: "Left rear angle of BS 339 parked under the shaded workshop canopy bay."
+      }
+    ]
+  },
+  {
+    id: "vw-jetta-silver-respray",
+    vehicle: "VW JETTA (SILVER — BODY REPAIR & RESPRAY)",
+    badge: "FRONT & REAR REPAIR, PRIMER, PAINT & POLISH • LILONGWE",
+    summary:
+      "A VW Jetta that arrived with a buckled bonnet, a damaged tail lamp area and a scuffed bumper, taken through stripping, primer, silver paint and machine polishing.",
+    thenImage: "images/jetta-front-damage-before.jpg",
+    nowImage: "images/jetta-left-side-gloss-polish.jpg",
+    thenLabel: "FRONT DAMAGE BEFORE",
+    nowLabel: "GLOSS SILVER AFTER POLISH",
+    stages: [
+      {
+        title: "01. Front Damage Before Repair",
+        img: "images/jetta-front-damage-before.jpg",
+        desc: "Front of the Jetta as it arrived, with the bonnet buckled on the left side above the headlamp."
+      },
+      {
+        title: "02. Rear Damage & Scuffed Bumper",
+        img: "images/jetta-rear-damage-before.jpg",
+        desc: "Rear view before work, showing the damaged tail lamp area and the scuffed black lower bumper."
+      },
+      {
+        title: "03. Lifted on Stands",
+        img: "images/jetta-right-side-wheels-off.jpg",
+        desc: "Right side with the wheels off and the car supported on stands in the workshop bay."
+      },
+      {
+        title: "04. Front Stripped & in Primer",
+        img: "images/jetta-front-stripped-primer.jpg",
+        desc: "Front bumper and lamps removed with the body in primer, inside the Auto Care Motors workshop."
+      },
+      {
+        title: "05. Rear Primer & Lamp Panels",
+        img: "images/jetta-rear-primer-lamp-panels.jpg",
+        desc: "Rear quarter and boot lid in primer, with the tail lamp panels exposed for repair."
+      },
+      {
+        title: "06. Side Panels in Primer",
+        img: "images/jetta-side-primer.jpg",
+        desc: "Full side of the Jetta sanded and primed, ready for the colour coat."
+      },
+      {
+        title: "07. Gloss Silver Coat & Polishing",
+        img: "images/jetta-left-side-gloss-polish.jpg",
+        desc: "Fresh silver paint on the left side with windows masked while the polisher works the panels."
+      },
+      {
+        title: "08. Machine Polishing the Bonnet",
+        img: "images/jetta-bonnet-machine-polish.jpg",
+        desc: "Bonnet and front wing being buffed with a machine polisher after paint."
+      },
+      {
+        title: "09. Smooth Gloss on the Rear Left",
+        img: "images/jetta-rear-left-gloss.jpg",
+        desc: "Rear door and quarter panel with a smooth, even silver finish and alloy wheel fitted."
+      }
+    ]
+  },
+  {
+    id: "volvo-front-end-repair",
+    vehicle: "VOLVO (FRONT-END BODYWORK — IN PROGRESS)",
+    badge: "FRONT-END REPAIR, FILLER & PRIMER • LILONGWE",
+    summary:
+      "A Volvo front end being prepared for paint, with the bumper and wing masked, body filler applied and primer going on at the workshop.",
+    thenImage: "images/volvo-front-masked-bodywork.jpg",
+    nowImage: "images/volvo-front-left-primer-closeup.jpg",
+    thenLabel: "FRONT MASKED & FILLED",
+    nowLabel: "PRIMER & SANDING",
+    stages: [
+      {
+        title: "01. Front Masked for Bodywork",
+        img: "images/volvo-front-masked-bodywork.jpg",
+        desc: "Grille, headlamps and bumper edges masked in newspaper with body filler and primer on the front wing."
+      },
+      {
+        title: "02. Sanding the Front Left Wing",
+        img: "images/volvo-front-left-sanding.jpg",
+        desc: "Technician hand-sanding the front left wing and door edge, with the wheel masked and bonnet raised."
+      },
+      {
+        title: "03. Primer Close-Up, Front Left",
+        img: "images/volvo-front-left-primer-closeup.jpg",
+        desc: "Close view of the primed front left wing and bumper corner with filler tin and tape at hand."
+      }
+    ]
+  },
+  {
+    id: "nissan-xtrail-front-repair",
+    vehicle: "NISSAN X-TRAIL (BLACK — FRONT-END REPAIR & PAINT)",
+    badge: "FRONT WING & BUMPER REPAIR, PRIMER & BLACK FINISH • LILONGWE",
+    summary:
+      "A black Nissan X-Trail with its front wing and bumper taken through masking and primer, then finished in gloss black and washed in our shaded bay.",
+    thenImage: "images/xtrail-front-primer.jpg",
+    nowImage: "images/xtrail-front-left-gloss-wash-bay.jpg",
+    thenLabel: "FRONT IN PRIMER",
+    nowLabel: "BLACK FINISH, WASHED",
+    stages: [
+      {
+        title: "01. Front Wing & Bumper in Primer",
+        img: "images/xtrail-front-primer.jpg",
+        desc: "Front wing and bumper sanded and primed in grey, with the wheel covered and the door edge masked in newspaper."
+      },
+      {
+        title: "02. Side View, Masked for Paint",
+        img: "images/xtrail-side-masked-primer.jpg",
+        desc: "Grey primer on the front wing and bumper next to the original black body, with the windscreen pillar masked."
+      },
+      {
+        title: "03. Black Finish, Left Front",
+        img: "images/xtrail-left-front-gloss.jpg",
+        desc: "Front left with the black finish back on the wing and bumper, wet and glossy after washing."
+      },
+      {
+        title: "04. Finished & Washed in the Bay",
+        img: "images/xtrail-front-left-gloss-wash-bay.jpg",
+        desc: "Left front three-quarter of the finished X-Trail under the shaded wash canopy at sunset."
       }
     ]
   }
