@@ -2039,3 +2039,15 @@ img { height: auto; }
 .loc-pill { text-decoration: none; transition: border-color 0.25s ease, color 0.25s ease; }
 .loc-pill svg { color: var(--accent-yellow); }
 .loc-pill:hover { border-color: var(--accent-yellow); color: var(--text-white); }
+
+
+/* car wash results: before / after pairs */
+.wash-results { margin-top: 3rem; }
+.wash-pairs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.wash-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0; }
+.wash-shot { position: relative; padding: 0; border: 1px solid var(--border-steel); border-radius: var(--radius-md); overflow: hidden; background: var(--surface-card); cursor: zoom-in; aspect-ratio: 4 / 3; }
+.wash-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+.wash-shot:hover img { transform: scale(1.04); }
+.wash-tag { position: absolute; left: 0.5rem; top: 0.5rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(22, 27, 29, 0.85); color: var(--text-white); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; }
+.wash-tag-after { background: var(--accent-yellow); color: var(--accent-ink); }
+@media (max-width: 960px) { .wash-pairs { grid-template-columns: 1fr; } }
