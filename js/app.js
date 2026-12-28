@@ -16,20 +16,35 @@ document.addEventListener("DOMContentLoaded", () => {
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 });
 
-/* 1. Live Monday–Saturday Open / Sunday Closed Indicator (Lilongwe time) */
+/* 1. Live Open / Closed Indicator (Lilongwe time: Mon–Sat 7:00 AM – 5:00 PM, Sunday closed) */
 function initLiveStatus() {
   const dot = document.getElementById("status-dot");
   const text = document.getElementById("live-status-text");
   if (!dot || !text) return;
+  const OPEN_HOUR = 7;
+  const CLOSE_HOUR = 17;
   let day;
+  let minutes;
   try {
-    day = new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Blantyre" })).getDay();
+    const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Blantyre", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+    const get = (t) => parts.find((p) => p.type === t).value;
+    day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
+    minutes = Number(get("hour")) * 60 + Number(get("minute"));
   } catch {
-    day = new Date().getDay();
+    const now = new Date();
+    day = now.getDay();
+    minutes = now.getHours() * 60 + now.getMinutes();
   }
-  const closed = day === 0;
-  dot.classList.toggle("is-closed", closed);
-  text.textContent = closed ? "Closed today (Sunday). Reopens Monday" : "Open today (Monday – Saturday)";
+  const isOpenDay = day >= 1 && day <= 6;
+  const openNow = isOpenDay && minutes >= OPEN_HOUR * 60 && minutes < CLOSE_HOUR * 60;
+  let msg;
+  if (openNow) msg = "Open now. Closes at 5:00 PM";
+  else if (isOpenDay && minutes < OPEN_HOUR * 60) msg = "Closed now. Opens today at 7:00 AM";
+  else if (day === 6) msg = "Closed now. Reopens Monday at 7:00 AM";
+  else if (day === 0) msg = "Closed today (Sunday). Reopens Monday at 7:00 AM";
+  else msg = "Closed now. Reopens tomorrow at 7:00 AM";
+  dot.classList.toggle("is-closed", !openNow);
+  text.textContent = msg;
 }
 
 /* 2. Mobile Navigation Toggle */
@@ -581,7 +596,7 @@ function initQuoteForm() {
     } catch {}
 
     summaryText.textContent = summary;
-    waLink.href = `https://wa.me/${get("whatsappLine") || "265999372469"}?text=${encodeURIComponent(summary)}`;
+    waLink.href = `https://wa.me/${get("whatsappLine") || "265996376344"}?text=${encodeURIComponent(summary)}`;
     form.hidden = true;
     success.hidden = false;
     copyBtn.onclick = async () => {

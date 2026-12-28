@@ -312,6 +312,49 @@ const WORKSHOP_PROJECTS = [
         desc: "Left front three-quarter of the finished X-Trail under the shaded wash canopy at sunset."
       }
     ]
+  },
+  {
+    id: "toyota-hilux-blue-respray",
+    vehicle: "TOYOTA HILUX DOUBLE CAB (BLUE — FULL RESPRAY)",
+    badge: "BODYWORK, PRIMER & FULL BLUE RESPRAY • LILONGWE",
+    summary:
+      "A Toyota Hilux double cab taken from faded, worn paint through sanding, primer and masking to a glossy blue finish.",
+    thenImage: "images/hilux-before-faded-blue.jpg",
+    nowImage: "images/hilux-finished-front-left.jpg",
+    thenLabel: "FADED BEFORE",
+    nowLabel: "GLOSS BLUE AFTER",
+    stages: [
+      {
+        title: "01. Before: Faded Paint & Worn Panels",
+        img: "images/hilux-before-faded-blue.jpg",
+        desc: "Hilux double cab as it arrived, with faded blue paint, scuffed front panels and a worn bull bar."
+      },
+      {
+        title: "02. Primer & Masking",
+        img: "images/hilux-primer-masked.jpg",
+        desc: "Body sanded and in grey primer, with the windows and mirror masked in newspaper and the front end covered."
+      },
+      {
+        title: "03. Painted & Front Stripped",
+        img: "images/hilux-painted-front-stripped.jpg",
+        desc: "Fresh blue paint on the bonnet, bumper and body with the front end and windscreen out for the final work."
+      },
+      {
+        title: "04. Finished: Front Left",
+        img: "images/hilux-finished-front-left.jpg",
+        desc: "Glossy blue finish with the bull bar, lights and chrome grille fitted back on."
+      },
+      {
+        title: "05. Finished: Right Side",
+        img: "images/hilux-finished-right-side.jpg",
+        desc: "Right side of the double cab with a smooth even finish, HILUX roll bar and silver alloy-style wheels."
+      },
+      {
+        title: "06. Finished: Left Side",
+        img: "images/hilux-finished-left-side.jpg",
+        desc: "Left side profile showing the clean paint, side steps and black roll bar after the respray."
+      }
+    ]
   }
 ];
 
